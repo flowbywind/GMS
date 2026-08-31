@@ -1,3 +1,5 @@
+
+
 GMS
 ===
 
@@ -8,4 +10,4 @@ GMS
 脚本部署：新建5个数据库（GMSAccount、GMSCms、GMSCrm、GMSLog、GMSOA），并执行源码里的Deploy.sql初始化表和数据
 配置更改：更改GMS.Web.Admin\Config\DaoConfig.xml下的数据库连接字符串
 启动：VS IIS Express或建立IIS对应网站（主网站项目GMS.Web.Admin）
-登录：初始化用户名：admin 密码：111111
+登录：初始化用户名：admin 密码：111111，需输入验证码
